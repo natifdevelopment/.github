@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/natifdotid/.github/main/profile/natif-light.png" alt="NATIF Banner" width="30%">
+  <img src="https://raw.githubusercontent.com/natifdotid/.github/main/profile/natif-light.png" alt="NATIF Banner" width="20%">
 </p>
 
 <h1 align="center">Nusantara Teknologi Kreatif (NATIF)</h1>
@@ -9,14 +9,12 @@ Building Enterprise Software, Cloud-Native Platforms, and AI-Powered Solutions.
 </p>
 
 <p align="center">
-
-![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
-![AI](https://img.shields.io/badge/AI-Powered-blueviolet)
-
+  <img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI-Powered-blueviolet" />
 </p>
 
 <p align="center">
@@ -236,10 +234,14 @@ https://github.com/natifdotid
 
 ---
 
+<hr>
+
+<h3 align="center">Engineering Digital Transformation</h3>
+
 <p align="center">
+Enterprise Software • Artificial Intelligence • Cloud Native • DevOps • Platform Engineering
+</p>
 
-**Engineering Digital Transformation**
-
-*Enterprise Software • Cloud Native • Artificial Intelligence • DevOps • Platform Engineering*
-
+<p align="center">
+Building reliable technology for enterprises, governments, and the future.
 </p>
