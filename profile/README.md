@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/natifdotid/.github/main/profile/natif-light.png" alt="NATIF Banner" width="20%">
+  <img src="https://raw.githubusercontent.com/natifdevelopment/.github/main/profile/natif-light.png" alt="NATIF Banner" width="20%">
 </p>
 
 <h1 align="center">Nusantara Teknologi Kreatif (NATIF)</h1>
